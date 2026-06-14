@@ -1,0 +1,56 @@
+# ============================================================
+# AIoT Intelligent Systems - Global Configuration
+# ============================================================
+
+project:
+  name: "AIoT Intelligent Systems"
+  version: "1.0.0"
+  author: "Ajaykarthi B S"
+  register_no: "111725109004"
+
+# --- Communication ---
+mqtt:
+  broker_host: "mqtt.example.com"
+  broker_port: 1883
+  qos: 1
+  keepalive: 60
+  topics:
+    drone_telemetry: "aiot/drone/telemetry"
+    sleep_biometrics: "aiot/sleep/biometrics"
+    security_events:  "aiot/security/events"
+
+# --- Edge Computing ---
+edge:
+  inference_interval_ms: 50        # 50ms max latency
+  model_cache_dir: "models/cache"
+  tinyml_threshold_kb: 256         # Max model size for edge
+
+# --- Cloud ---
+azure:
+  iot_hub_connection_string: "${AZURE_IOT_HUB_CONNECTION_STRING}"
+  model_registry_url: "${AZURE_MODEL_REGISTRY_URL}"
+
+# --- Case Study A: Drone Delivery ---
+drone:
+  max_speed_kmh: 80
+  obstacle_detection_fps: 30
+  telemetry_interval_ms: 100
+  bvlos_enabled: true
+  lidar_range_m: 50
+  confidence_threshold: 0.75
+
+# --- Case Study B: Smart Sleep ---
+sleep:
+  sampling_rate_hz: 256            # BCG sampling frequency
+  window_size_sec: 30              # Analysis window
+  noise_filter: "wavelet"
+  sleep_stages: ["Awake", "N1", "N2", "N3", "REM"]
+  temp_adjustment_range_c: [18, 26]
+
+# --- Case Study C: Security ---
+security:
+  behavioral_window_sec: 5
+  deepfake_audio_threshold: 0.85
+  anomaly_score_threshold: 0.90
+  lockdown_on_threat: true
+  multimodal_enabled: true

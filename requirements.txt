@@ -1,0 +1,52 @@
+# ============================================================
+# AIoT Intelligent Systems - Python Dependencies
+# ============================================================
+
+# Core ML & Deep Learning
+tensorflow>=2.13.0
+tensorflow-lite>=2.13.0
+torch>=2.0.0
+torchvision>=0.15.0
+scikit-learn>=1.3.0
+onnxruntime>=1.15.0
+
+# Signal Processing (Smart Sleep / BCG)
+numpy>=1.24.0
+scipy>=1.11.0
+PyWavelets>=1.4.1
+
+# Computer Vision (Drone Delivery)
+opencv-python>=4.8.0
+Pillow>=10.0.0
+ultralytics>=8.0.0      # YOLOv8
+
+# IoT Communication
+paho-mqtt>=1.6.1
+aiocoap>=0.4.3
+
+# Cloud Integration
+azure-iot-device>=2.13.0
+azure-iot-hub>=2.6.1
+
+# Data & Visualization
+pandas>=2.0.0
+matplotlib>=3.7.0
+plotly>=5.15.0
+seaborn>=0.12.0
+
+# Behavioral Biometrics / Security
+cryptography>=41.0.0
+
+# API & Utilities
+requests>=2.31.0
+python-dotenv>=1.0.0
+pyyaml>=6.0.1
+tqdm>=4.66.0
+
+# Notebooks
+jupyterlab>=4.0.0
+ipywidgets>=8.0.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
